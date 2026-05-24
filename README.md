@@ -38,8 +38,6 @@ pip install numpy pandas tensorflow
 1. Buka Jupyter Notebook, Google Colab, atau VS Code (dengan ekstensi Jupyter).
 2. Buka file `main.ipynb` tersebut.
 3. Jalankan blok sel kode (cell) satu per satu dari atas ke bawah secara berurutan.
-4. Tunggu hingga proses training (10 epochs) selesai. Output akan menampilkan progress bar beserta metrik akurasi (accuracy) dan loss dari proses training dan validation.
+4. Tunggu hingga proses training (10 epochs) selesai. Output akan menampilkan progress bar beserta metrik akurasi (accuracy) dan loss dari proses training dan validation. 
 
-> **Tugas Praktikum:**
-> Untuk keperluan unggah (upload) ke GitHub sesuai instruksi modul, jadikan folder ini sebuah repository (menggunakan git init) lalu beri nama repositori pada saat pembuatan di GitHub dengan format:
-> `NIM-PraktikumKB-Pertemuan8` (ganti `NIM` dengan Nomor Induk Mahasiswa milikmu).
+
